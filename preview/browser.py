@@ -9,6 +9,7 @@ from websockets.exceptions import ConnectionClosed
 from websockets.sync.client import connect
 
 from chrome import ChromeConnection
+from github_pages import open_github_page
 
 
 @contextmanager
@@ -80,18 +81,14 @@ def isolated_browser(theme):
                                 ]
                             },
                         )
-                        chrome.request(
-                            "Page.navigate", {"url": "https://github.com/Castrozan"}
+                        open_github_page(
+                            chrome,
+                            "https://github.com/Castrozan",
+                            "document.readyState === 'complete' && "
+                            "!!document.querySelector('article.markdown-body')",
+                            "The public GitHub profile did not load",
+                            timeout=30,
                         )
-                        deadline = time.monotonic() + 30
-                        while not chrome.evaluate(
-                            "document.readyState === 'complete' && !!document.querySelector('article.markdown-body')"
-                        ):
-                            if time.monotonic() > deadline:
-                                raise RuntimeError(
-                                    "The public GitHub profile did not load"
-                                )
-                            time.sleep(0.1)
                         yield chrome
                     finally:
                         if process.poll() is None:
