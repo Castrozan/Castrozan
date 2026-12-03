@@ -1,11 +1,11 @@
 <table><tr>
 <td width="200"><a href="https://raw.githubusercontent.com/Castrozan/Castrozan/master/assets/nix-dark.gif#gh-dark-mode-only"><img width="200" src="https://raw.githubusercontent.com/Castrozan/Castrozan/master/assets/nix-dark.gif#gh-dark-mode-only" alt="Animated lambda"></a><a href="https://raw.githubusercontent.com/Castrozan/Castrozan/master/assets/nix-light.gif#gh-light-mode-only"><img width="200" src="https://raw.githubusercontent.com/Castrozan/Castrozan/master/assets/nix-light.gif#gh-light-mode-only" alt="Animated lambda"></a></td>
-<td><strong>Languages</strong><pre>Python     ▓▓▓▓▓▓▓▓▓░░░░░░░░ 55.63 %
-TypeScript ▓▓░░░░░░░░░░░░░░░ 12.83 %
-Rust       ▓▓░░░░░░░░░░░░░░░ 11.32 %
-Nix        ▓▓░░░░░░░░░░░░░░░ 10.15 %
-JavaScript ▓░░░░░░░░░░░░░░░░  5.72 %
-QML        ▓░░░░░░░░░░░░░░░░  4.35 %</pre></td>
+<td><strong>Languages</strong><pre>Python     ▓▓▓▓▓▓▓▓▓░░░░░░░░ 55.74 %
+TypeScript ▓▓░░░░░░░░░░░░░░░ 12.78 %
+Rust       ▓▓░░░░░░░░░░░░░░░ 11.28 %
+Nix        ▓▓░░░░░░░░░░░░░░░ 10.17 %
+JavaScript ▓░░░░░░░░░░░░░░░░  5.70 %
+QML        ▓░░░░░░░░░░░░░░░░  4.33 %</pre></td>
 <td><strong>What I build</strong><p><a href="https://github.com/Castrozan/.dotfiles">Declarative systems</a><br>NixOS and macOS, built from one configuration.</p><p><a href="https://github.com/Castrozan/clawde">Tools for agents</a><br>Persistent workspaces and local voice input.</p></td>
 </tr></table>
 
